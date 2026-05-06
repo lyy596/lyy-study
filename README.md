@@ -1,4 +1,4 @@
-[index.txt](https://github.com/user-attachments/files/27430393/index.txt)
+[index.html](https://github.com/user-attachments/files/27430393/index.txt)
 # lyy-study<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
